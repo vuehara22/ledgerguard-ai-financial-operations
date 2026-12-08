@@ -21,9 +21,9 @@ export function Showcase() {
   return (
     <div className="landing">
       <header className="landing-header">
-        <div className="landing-container landing-nav">
+        <div className="landing-container landing-nav" style={{ flexWrap: "wrap" }}>
           <Brand />
-          <a href={process.env.NEXT_PUBLIC_CONTACT_URL ?? "https://valeriauehara.com/"} className="button button-primary">Discuss Your Implementation <ArrowRight size={16} /></a>
+          <a href={process.env.NEXT_PUBLIC_CONTACT_URL ?? "https://valeriauehara.com/"} className="button button-primary">Discuss a Pilot <ArrowRight size={16} /></a>
         </div>
       </header>
       <main className="landing-container architecture-page">
