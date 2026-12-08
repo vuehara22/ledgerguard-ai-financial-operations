@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ledgerguard-ai-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: LEDGERGUARD_SECURE_COOKIES
+        value: "true"
