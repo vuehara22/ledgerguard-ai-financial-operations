@@ -1,0 +1,96 @@
+[
+  {
+    "invoice_id": "sample-risk",
+    "description": "A repeated invoice number and an altered synthetic payment account.",
+    "expected_rule_ids": [
+      "BANK_CHANGE",
+      "EXACT_DUPLICATE"
+    ],
+    "expected_status": "Partial Match"
+  },
+  {
+    "invoice_id": "sample-clean",
+    "description": "Invoice, purchase order, supplier account, and receipt agree.",
+    "expected_rule_ids": [],
+    "expected_status": "Matched"
+  },
+  {
+    "invoice_id": "sample-near",
+    "description": "The same invoice is presented with modified identifier formatting.",
+    "expected_rule_ids": [
+      "NEAR_DUPLICATE"
+    ],
+    "expected_status": "Partial Match"
+  },
+  {
+    "invoice_id": "sample-over",
+    "description": "The invoice total exceeds the amount authorized on the purchase order.",
+    "expected_rule_ids": [
+      "PO_TAX",
+      "PO_TOTAL"
+    ],
+    "expected_status": "Exception"
+  },
+  {
+    "invoice_id": "sample-quantity",
+    "description": "The invoice bills more units than the matching order and receipt.",
+    "expected_rule_ids": [
+      "PO_TAX",
+      "PO_TOTAL",
+      "QUANTITY",
+      "RECEIPT_QUANTITY"
+    ],
+    "expected_status": "Exception"
+  },
+  {
+    "invoice_id": "sample-bank",
+    "description": "A new payment account reference differs from the vendor master.",
+    "expected_rule_ids": [
+      "BANK_CHANGE"
+    ],
+    "expected_status": "Partial Match"
+  },
+  {
+    "invoice_id": "sample-receipt",
+    "description": "The purchase order has no goods receipt.",
+    "expected_rule_ids": [
+      "MISSING_RECEIPT"
+    ],
+    "expected_status": "Manual Review Required"
+  },
+  {
+    "invoice_id": "sample-price",
+    "description": "The invoice unit price exceeds the approved tolerance.",
+    "expected_rule_ids": [
+      "PO_TAX",
+      "PO_TOTAL",
+      "PRICE_VARIANCE"
+    ],
+    "expected_status": "Exception"
+  },
+  {
+    "invoice_id": "sample-vendor",
+    "description": "The supplier is inactive or unauthorized in the vendor master.",
+    "expected_rule_ids": [
+      "UNAUTHORIZED_SUPPLIER"
+    ],
+    "expected_status": "Partial Match"
+  },
+  {
+    "invoice_id": "sample-arithmetic",
+    "description": "Subtotal plus tax differs from the stated total.",
+    "expected_rule_ids": [
+      "ARITHMETIC",
+      "PO_TOTAL"
+    ],
+    "expected_status": "Exception"
+  },
+  {
+    "invoice_id": "sample-policy",
+    "description": "An invoice above $25,000 lacks documented dual approval.",
+    "expected_rule_ids": [
+      "POLICY_APPROVAL"
+    ],
+    "expected_status": "Partial Match"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Can an invoice above $25,000 be approved by one manager?",
+    "policy": "FIN-001",
+    "section": "Dual approval above $25,000"
+  },
+  {
+    "query": "What happens when a supplier changes its bank account?",
+    "policy": "FIN-005",
+    "section": "Supplier bank account change procedure"
+  },
+  {
+    "query": "Is a purchase order mandatory?",
+    "policy": "FIN-003",
+    "section": "Mandatory purchase order"
+  },
+  {
+    "query": "What is the permitted unit price variance?",
+    "policy": "FIN-008",
+    "section": "Unit price tolerance"
+  },
+  {
+    "query": "Can payment be approved without a goods receipt?",
+    "policy": "FIN-006",
+    "section": "Receipt approval gate"
+  },
+  {
+    "query": "Are train fares reimbursable?",
+    "policy": null,
+    "section": null
+  }
+]
