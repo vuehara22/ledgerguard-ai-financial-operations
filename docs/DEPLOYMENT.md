@@ -44,3 +44,10 @@ synthetic records. Keep one backend instance for this prototype.
 After `/health` succeeds, set the backend service's HTTPS origin as the
 server-side `BACKEND_URL` in the Vercel frontend project. Verify the dashboard,
 an audit rerun, and a review decision before sharing the demo.
+
+### Public sales walkthrough on Vercel
+
+Deploy from `frontend/` with `LEDGERGUARD_SHOWCASE=1` at build time. This mode
+uses a verified synthetic audit snapshot and provides a downloadable sample and
+interactive ROI calculator without requiring an API. For a live sandbox,
+remove the flag and configure `BACKEND_URL` before rebuilding.
